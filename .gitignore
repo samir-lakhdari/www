@@ -6,4 +6,4 @@ dist
 .remote-assets
 components.d.ts
 .env
-.env
+build.sh
